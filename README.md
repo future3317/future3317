@@ -1,4 +1,5 @@
 ### Hi there, I'm Ruihan Liu (刘睿涵) 👋
+<img src="https://komarev.com/ghpvc/?username=future3317&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
 
 🎓 Second-year Ph.D. student in Computer Science at **Fudan University** (2025–), supervised by Prof. Jianbo Yu.
 🎓 B.Eng. in Automation, **Beijing Institute of Technology** (2021–2025).
@@ -15,6 +16,21 @@
 - **[Equivariant Covariance Tensors: Guaranteed SPD Uncertainty for Tensor-Valued Geometric Learning.](https://proceedings.mlr.press/v306/liu26bk.html)**
   **Ruihan Liu**, Yu Ji, Jianbo Yu, Shifu Yan, Qingchao Jiang.
   *ICML 2026* (Poster, CCF-A).
+
+#### 📊 GitHub Stats
+<div align="center">
+  <a href="https://github.com/anuraghazra/github-readme-stats">
+    <img height="165" src="https://github-readme-stats.vercel.app/api?username=future3317&show_icons=true&hide_border=true&rank_icon=github" alt="GitHub stats" />
+  </a>
+  <a href="https://github.com/DenverCoder1/github-readme-streak-stats">
+    <img height="165" src="./profile/streak.svg" alt="GitHub Streak" />
+  </a>
+</div>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/future3317/future3317/output/github-contribution-grid-snake-dark.svg" />
+  <img alt="github-contribution-grid-snake" src="https://raw.githubusercontent.com/future3317/future3317/output/github-contribution-grid-snake.svg" />
+</picture>
 
 #### 🔗 Links
 - 🌐 **Personal homepage:** [future3317.github.io](https://future3317.github.io/)
