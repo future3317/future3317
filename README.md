@@ -12,10 +12,14 @@
 🎓 B.Eng. in Automation, **Beijing Institute of Technology** (2021–2025).
 
 #### 🔗 Links
-[![Homepage](https://img.shields.io/badge/Homepage-future3317.github.io-0e75b6?style=for-the-badge&logo=githubpages&logoColor=white)](https://future3317.github.io/)
-[![Email](https://img.shields.io/badge/Email-rhliu25%40m.fudan.edu.cn-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rhliu25@m.fudan.edu.cn)
-[![GitHub followers](https://img.shields.io/github/followers/future3317?style=for-the-badge&logo=github)](https://github.com/future3317?tab=followers)
-[![GitHub stars](https://img.shields.io/github/stars/future3317?style=for-the-badge&logo=github)](https://github.com/future3317?tab=stars)
+<div>
+  <a href="https://future3317.github.io/"><img src="https://img.shields.io/badge/Homepage-0e75b6?style=flat-square&logo=githubpages&logoColor=white" alt="Homepage" /></a>
+  <a href="mailto:rhliu25@m.fudan.edu.cn"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://scholar.google.com/citations?user=6_QUwbEAAAAJ&hl=zh-CN"><img src="https://img.shields.io/badge/Google%20Scholar-4285F4?style=flat-square&logo=googlescholar&logoColor=white" alt="Google Scholar" /></a>
+  <a href="https://www.linkedin.com/in/ruihan-liu-919017421"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/future3317?tab=followers"><img src="https://img.shields.io/github/followers/future3317?style=flat-square&logo=github" alt="Followers" /></a>
+  <a href="https://github.com/future3317?tab=stars"><img src="https://img.shields.io/github/stars/future3317?style=flat-square&logo=github" alt="Stars" /></a>
+</div>
 
 #### 🔬 Research Interests
 - **AI for crystal:** physically consistent, symmetry-aware models for crystal property prediction.
