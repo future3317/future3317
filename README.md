@@ -41,9 +41,7 @@
 
 #### 📊 GitHub Stats
 <div align="center">
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=future3317&show_icons=true&hide_border=true&rank_icon=github" alt="GitHub stats" />
-  </a>
+  <img height="165" src="./profile/stats.svg" alt="GitHub stats" />
   <a href="https://github.com/DenverCoder1/github-readme-streak-stats">
     <img height="165" src="./profile/streak.svg" alt="GitHub Streak" />
   </a>
